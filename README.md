@@ -11,7 +11,7 @@
 
 ---
 
-### 🚀 About Me:
+### 🚀 Sobre mí:
 
 - Full Stack Developer en formación en **4Geeks Academy** (React, Node.js, Python, TypeScript, SQL) con 14 certificaciones en IA aplicada.
 - Técnico de soporte informático con más de 5 años de experiencia en **Helpdesk N1/N2**, mantenimiento de hardware/software y atención al usuario.
@@ -20,7 +20,7 @@
 
 ---
 
-### 🛠️ Technical Skills:
+### 🛠️ Habilidades técnicas:
 
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
@@ -79,6 +79,6 @@
 
 ---
 
-### ⚡ Fun fact:
+### ⚡ Dato curioso:
 
 Cuando no estoy programando, me encontrarás reparando equipos, aprendiendo nuevas tecnologías o creando contenido sobre soporte IT en mis redes sociales.
