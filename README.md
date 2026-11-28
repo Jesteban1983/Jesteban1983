@@ -1,6 +1,6 @@
-# ð Hola, soy Jonathan Esteban Barona
+# 👋 Hola, soy Jonathan Esteban Barona
 
-### ð Full Stack Developer en formaciÃ³n Â· React, Node.js, Python & TypeScript
+### 🚀 Full Stack Developer en formación · React, Node.js, Python & TypeScript
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/jonathanesteban)
 [![Web](https://img.shields.io/badge/Web-jonathanesteban.dev-000?style=flat&logo=google-chrome&logoColor=white)](https://jonathanesteban.dev)
@@ -11,16 +11,16 @@
 
 ---
 
-### ð About Me:
+### 🚀 About Me:
 
-- Full Stack Developer en formaciÃ³n en **4Geeks Academy** (React, Node.js, Python, TypeScript, SQL) con 14 certificaciones en IA aplicada.
-- TÃ©cnico de soporte informÃ¡tico con mÃ¡s de 5 aÃ±os de experiencia en **Helpdesk N1/N2**, mantenimiento de hardware/software y atenciÃ³n al usuario.
-- Combino experiencia operativa real con conocimientos tÃ©cnicos actualizados para aportar soluciones end-to-end.
+- Full Stack Developer en formación en **4Geeks Academy** (React, Node.js, Python, TypeScript, SQL) con 14 certificaciones en IA aplicada.
+- Técnico de soporte informático con más de 5 años de experiencia en **Helpdesk N1/N2**, mantenimiento de hardware/software y atención al usuario.
+- Combino experiencia operativa real con conocimientos técnicos actualizados para aportar soluciones end-to-end.
 - Busco un puesto de **Full Stack Developer (junior)** o **Helpdesk / Soporte de escritorio** en Barcelona o en remoto.
 
 ---
 
-### ð ï¸ Technical Skills:
+### 🛠️ Technical Skills:
 
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
@@ -38,37 +38,37 @@
 
 ---
 
-### ð Proyectos destacados:
+### 🚀 Proyectos destacados:
 
-- [**AI Engineering Company Project (monorepo)**](https://github.com/4GeeksAcademy/jesteban1983-ai-engineering-company-project-monorepo) â monorepo consolidado (FastAPI, Docker, agents, workflows, RAG). En producciÃ³n en https://jesteban1983-trackflow.vercel.app
-- [**jonathanesteban.dev**](https://github.com/Jesteban1983/jonathanesteban) â portfolio personal (Astro + Netlify)
-- [**Portafolio**](https://github.com/Jesteban1983/Portafolio) â portfolio personal (HTML & CSS)
-- [**FundaciÃ³n Gil**](https://github.com/Jesteban1983/FundacionGil) â web para una fundaciÃ³n solidaria
-- [**Amigo Secreto**](https://github.com/Jesteban1983/amigoSecreto) â app para sortear amigos secretos (JavaScript)
-- [**NÃºmero Secreto**](https://github.com/Jesteban1983/Numero-secreto) â juego de adivinanza (JavaScript)
-- [**CSS Layouts**](https://github.com/Jesteban1983/css-layouts-tutorial-exercises) â ejercicios de layouts en CSS
-- [**Postcard**](https://github.com/Jesteban1983/exercise-postcard) â prÃ¡ctica de HTML/CSS
-
----
-
-### ð EducaciÃ³n:
-
-- **2026 â Actualidad**: Full Stack Developer & IA Engineer, **4Geeks Academy**, EspaÃ±a (14 certificaciones)
-- **2026 â Actualidad**: Sistemas MicroinformÃ¡ticos, **FPLlefia**, Barcelona
-- **2003 â 2006**: ComputaciÃ³n e InformÃ¡tica, **Instituto CESCA**, PerÃº
-- **2007**: ReparaciÃ³n de Computadoras, **Instituto SISE**, PerÃº
+- [**AI Engineering Company Project (monorepo)**](https://github.com/4GeeksAcademy/jesteban1983-ai-engineering-company-project-monorepo) — monorepo consolidado (FastAPI, Docker, agents, workflows, RAG). En producción en https://jesteban1983-trackflow.vercel.app
+- [**jonathanesteban.dev**](https://github.com/Jesteban1983/jonathanesteban) — portfolio personal (Astro + Netlify)
+- [**Portafolio**](https://github.com/Jesteban1983/Portafolio) — portfolio personal (HTML & CSS)
+- [**Fundación Gil**](https://github.com/Jesteban1983/FundacionGil) — web para una fundación solidaria
+- [**Amigo Secreto**](https://github.com/Jesteban1983/amigoSecreto) — app para sortear amigos secretos (JavaScript)
+- [**Número Secreto**](https://github.com/Jesteban1983/Numero-secreto) — juego de adivinanza (JavaScript)
+- [**CSS Layouts**](https://github.com/Jesteban1983/css-layouts-tutorial-exercises) — ejercicios de layouts en CSS
+- [**Postcard**](https://github.com/Jesteban1983/exercise-postcard) — práctica de HTML/CSS
 
 ---
 
-### ð Idiomas:
+### 📚 Educación:
 
-- EspaÃ±ol â Nativo
-- CatalÃ¡n â BÃ¡sico
-- InglÃ©s â BÃ¡sico
+- **2026 – Actualidad**: Full Stack Developer & IA Engineer, **4Geeks Academy**, España (14 certificaciones)
+- **2026 – Actualidad**: Sistemas Microinformáticos, **FPLlefia**, Barcelona
+- **2003 – 2006**: Computación e Informática, **Instituto CESCA**, Perú
+- **2007**: Reparación de Computadoras, **Instituto SISE**, Perú
 
 ---
 
-### ð« CÃ³mo contactarme:
+### 🌍 Idiomas:
+
+- Español – Nativo
+- Catalán – Básico
+- Inglés – Básico
+
+---
+
+### 📫 Cómo contactarme:
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/jonathanesteban)
 [![Web](https://img.shields.io/badge/Web-jonathanesteban.dev-000?style=flat&logo=google-chrome&logoColor=white)](https://jonathanesteban.dev)
@@ -79,6 +79,6 @@
 
 ---
 
-### â¡ Fun fact:
+### ⚡ Fun fact:
 
-Cuando no estoy programando, me encontrarÃ¡s reparando equipos, aprendiendo nuevas tecnologÃ­as o creando contenido sobre soporte IT en mis redes sociales.
+Cuando no estoy programando, me encontrarás reparando equipos, aprendiendo nuevas tecnologías o creando contenido sobre soporte IT en mis redes sociales.
